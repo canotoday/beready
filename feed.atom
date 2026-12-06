@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-05T06:53:29.059Z</id>
+    <id>urn:2026-12-06T06:42:01.556Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-05T06:53:29.059Z</updated>
+    <updated>2026-12-06T06:42:01.556Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -26,17 +26,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Strings in text-overflow: A Win for Truncated Text!]]></title>
-        <id>https://css-tricks.com/?p=398723</id>
-        <link href="https://css-tricks.com/css-text-overflow-strings/"/>
-        <updated>2026-12-04T14:58:11.000Z</updated>
-        <summary type="html"><![CDATA[What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. 
-Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Daniel Schwarz</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[How to Localize a React App for German-Speaking Users with i18next]]></title>
         <id>6b120e2e36eb2314b84420d5</id>
         <link href="https://www.freecodecamp.org/news/localize-react-app-german-i18next/"/>
@@ -54,17 +43,6 @@ Strings in text-overflow: A Win for Truncated Text! originally handwritten and p
         <summary type="html"><![CDATA[Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also]]></summary>
         <author>
             <name>Orim Dominic Adah</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[translate3d()]]></title>
-        <id>https://css-tricks.com/?page_id=394943</id>
-        <link href="https://css-tricks.com/almanac/functions/t/translate3d/"/>
-        <updated>2026-12-03T16:26:16.000Z</updated>
-        <summary type="html"><![CDATA[The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.
-translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Gabriel Shoyombo</name>
         </author>
     </entry>
     <entry>
@@ -95,35 +73,6 @@ translate3d() originally handwritten and published with love on CSS-Tricks. You 
         <summary type="html"><![CDATA[Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje]]></summary>
         <author>
             <name>Bala Priya C</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Expanded Font Fallbacks]]></title>
-        <id>https://css-tricks.com/?p=396152</id>
-        <link href="https://css-tricks.com/expanded-font-fallbacks/"/>
-        <updated>2026-12-02T15:03:43.000Z</updated>
-        <summary type="html"><![CDATA[I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?
-@font-face {
-  font-family: "NewFont";
-  src: url("./fonts/NewFont-Variable.woff2") format("woff2") tech(variations);
-  font-display: swap;
-  font-weight: 200 700;
-}
-It’s declared on …
-Expanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[alpha()]]></title>
-        <id>https://css-tricks.com/?page_id=398844</id>
-        <link href="https://css-tricks.com/almanac/functions/a/alpha/"/>
-        <updated>2026-12-01T17:39:54.000Z</updated>
-        <summary type="html"><![CDATA[The CSS alpha() function takes a relative color and adds transparency to it.
-alpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
         </author>
     </entry>
     <entry>
@@ -167,17 +116,6 @@ alpha() originally handwritten and published with love on CSS-Tricks. You should
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[CSS timeline-scope: One Scroll, Multiple Carousels]]></title>
-        <id>https://css-tricks.com/?p=395601</id>
-        <link href="https://css-tricks.com/css-timeline-scope-multiple-carousels/"/>
-        <updated>2026-11-30T14:51:09.000Z</updated>
-        <summary type="html"><![CDATA[When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.
-CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Preethi</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[A Little Magic In December’s Hustle (2026 Wallpapers Edition)]]></title>
         <id>https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/</id>
         <link href="https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/"/>
@@ -185,98 +123,6 @@ CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and pu
         <summary type="html"><![CDATA[With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Cosima Mielke)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Using light-dark() without getting caught out]]></title>
-        <id>https://css-tricks.com/?p=398761</id>
-        <link href="https://css-tricks.com/using-light-dark-without-getting-caught-out/"/>
-        <updated>2026-11-27T16:01:31.000Z</updated>
-        <summary type="html"><![CDATA[I honestly hadn't thought about "getting caught" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.
-Using light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RSS Club: Preview Art-Directed Scrollytelling Article]]></title>
-        <id>https://css-tricks.com/?p=398743</id>
-        <link href="https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/"/>
-        <updated>2026-11-25T15:32:42.000Z</updated>
-        <summary type="html"><![CDATA[Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.
-We’re going full 2013-meets-2026 with an art-directed piece that …
-RSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Style Queries as Conditional Modifiers]]></title>
-        <id>https://css-tricks.com/?p=398126</id>
-        <link href="https://css-tricks.com/css-style-queries-as-conditional-modifiers/"/>
-        <updated>2026-11-25T14:06:34.000Z</updated>
-        <summary type="html"><![CDATA[Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up.
-Style Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Kevin Powell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Using Fallbacks for a Robust Front-End]]></title>
-        <id>https://css-tricks.com/?p=396490</id>
-        <link href="https://css-tricks.com/using-frontend-fallbacks/"/>
-        <updated>2026-11-23T14:21:44.000Z</updated>
-        <summary type="html"><![CDATA[It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.
-Using Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Steve Frenzel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dev Material Archive]]></title>
-        <id>https://css-tricks.com/?p=398239</id>
-        <link href="https://css-tricks.com/dev-material-archive/"/>
-        <updated>2026-11-23T14:18:50.000Z</updated>
-        <summary type="html"><![CDATA[A new resource resurrecting lost web-dev articles and posts:
-This is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to 
-…
-Dev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Andy Clarke answers six questions about Standout Designs for the Web]]></title>
-        <id>https://css-tricks.com/?p=397535</id>
-        <link href="https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/"/>
-        <updated>2026-11-20T15:03:47.000Z</updated>
-        <summary type="html"><![CDATA[Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites.
-The book draws …
-Andy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[scroll-state()]]></title>
-        <id>https://css-tricks.com/?page_id=397984</id>
-        <link href="https://css-tricks.com/almanac/functions/s/scroll-state/"/>
-        <updated>2026-11-19T14:57:54.000Z</updated>
-        <summary type="html"><![CDATA[The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior.
-scroll-state() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>John Rhea</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[When Everything Has Changed, What Do We Do Next?]]></title>
-        <id>https://css-tricks.com/?p=398054</id>
-        <link href="https://css-tricks.com/when-everything-has-changed/"/>
-        <updated>2026-11-18T14:55:21.000Z</updated>
-        <summary type="html"><![CDATA[It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is …
-When Everything Has Changed, What Do We Do Next? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Andy Bell</name>
         </author>
     </entry>
     <entry>
@@ -300,28 +146,6 @@ When Everything Has Changed, What Do We Do Next? originally handwritten and publ
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Staggering Scroll-Driven Animations with animation-range-start]]></title>
-        <id>https://css-tricks.com/?p=395816</id>
-        <link href="https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/"/>
-        <updated>2026-11-16T16:47:05.000Z</updated>
-        <summary type="html"><![CDATA[Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.
-Staggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Lee Meyer</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[10 Big Ol’ 2027 Black Friday Deals]]></title>
-        <id>https://css-tricks.com/?p=397800</id>
-        <link href="https://css-tricks.com/2027-front-end-black-friday-deals/"/>
-        <updated>2026-11-13T14:05:24.000Z</updated>
-        <summary type="html"><![CDATA[A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business.
-10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Should You Actually Add AI To That? A Four-Question Audit For Product Teams]]></title>
         <id>https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/</id>
         <link href="https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/"/>
@@ -329,16 +153,6 @@ Staggering Scroll-Driven Animations with animation-range-start originally handwr
         <summary type="html"><![CDATA[An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Victor Yocco)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A New Community For In-House UX People]]></title>
-        <id>https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/</id>
-        <link href="https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/"/>
-        <updated>2026-11-06T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Paul Boag)</name>
         </author>
     </entry>
 </feed>
